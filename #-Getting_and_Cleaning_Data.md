@@ -1,5 +1,3 @@
-# Getting_and_Cleaning_Data
-
 ## Week 1
 Before we collect the data it is advisable to create a directory to save it.
 ~~~
